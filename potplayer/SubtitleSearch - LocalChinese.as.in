@@ -1,0 +1,19 @@
+string GetTitle() { return "本机生成简体中文字幕"; }
+string GetVersion() { return "2.0"; }
+string GetDesc() { return "用独立的本地字幕应用处理当前视频。"; }
+string GetLanguages() { return "zh"; }
+
+string SubtitleWebSearch(string MovieFileName, dictionary MovieMetaData)
+{
+    if (MovieFileName.empty() || MovieFileName.find("://") >= 0 || MovieFileName.find("\"") >= 0) return "";
+    HostExecuteProgram("__APP_EXE__", "--launch \"" + MovieFileName + "\"");
+    return "本机字幕生成已启动";
+}
+
+array<dictionary> SubtitleSearch(string MovieFileName, dictionary MovieMetaData)
+{
+    array<dictionary> result;
+    return result;
+}
+
+string SubtitleDownload(string id) { return ""; }

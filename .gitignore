@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.part
+/dist/
+/cache/
+/models/
+/runtime/
+*.srt
+*.mp4
+*.mkv
+*.gguf
